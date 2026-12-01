@@ -1240,14 +1240,14 @@ windows-terminal = ["colorama (>=0.4.6)"]
 
 [[package]]
 name = "pyld"
-version = "3.1.0"
+version = "3.3.0"
 description = "Python implementation of the JSON-LD API"
 optional = false
 python-versions = "*"
 groups = ["main"]
 files = [
-    {file = "pyld-3.1.0-py3-none-any.whl", hash = "sha256:bb6418dfdc159e354b8cb42673086c86ce928023559742366e84109723932ef3"},
-    {file = "pyld-3.1.0.tar.gz", hash = "sha256:7d02699af8e22f896cd7da094c0199063b5916dd018b1d2ec2a966d429270401"},
+    {file = "pyld-3.3.0-py3-none-any.whl", hash = "sha256:58aa63542a5989431426bdfef932db0d1b974e2928e179f74d5a903804de9692"},
+    {file = "pyld-3.3.0.tar.gz", hash = "sha256:cf5353786582056e76cb1698db32d8fc796250703311d0e5e33dd3e86f23e031"},
 ]
 
 [package.dependencies]
@@ -1258,8 +1258,10 @@ lxml = "*"
 [package.extras]
 aiohttp = ["aiohttp"]
 cachetools = ["cachetools"]
+cli = ["requests-cache (>=1.3)", "typer (>=0.27)"]
 frozendict = ["frozendict"]
 requests = ["requests"]
+requests-cache = ["requests-cache (>=1.3)"]
 
 [[package]]
 name = "pymediainfo"
